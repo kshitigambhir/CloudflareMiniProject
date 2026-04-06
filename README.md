@@ -1,6 +1,7 @@
 # 🚀 AI DSA Assistant (Cloudflare AI App)
 
 An AI-powered DSA (Data Structures & Algorithms) assistant built using Cloudflare’s developer platform. This application allows users to ask coding-related questions and receive intelligent, context-aware responses using LLMs.
+<img width="1811" height="864" alt="image" src="https://github.com/user-attachments/assets/e012fc62-aa24-4cae-bab1-5745e82aa69e" />
 
 ---
 
